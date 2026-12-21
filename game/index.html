@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GLASSGROW — one room, three locks</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div id="brand">
+      <span id="brand-mark" aria-hidden="true"></span>
+      <div>
+        <h1>GLASSGROW</h1>
+        <p id="tagline">the sunroom that grows shut</p>
+      </div>
+    </div>
+    <p id="objective" role="status"></p>
+    <div id="top-actions">
+      <button id="hint-btn" type="button">Hint</button>
+      <button id="sound-btn" type="button" aria-pressed="true">Sound on</button>
+      <button id="reset-btn" type="button">Restart</button>
+    </div>
+  </header>
+
+  <main id="stage">
+    <div id="room-wrap">
+      <div id="room-art" aria-hidden="true"></div>
+      <div id="hotspots"></div>
+      <div id="lock-strip" aria-label="Door locks">
+        <span class="lock-chip" id="chip-vine">LOCK 1 · VINE</span>
+        <span class="lock-chip" id="chip-dial">LOCK 2 · DIAL</span>
+        <span class="lock-chip" id="chip-keypad">LOCK 3 · KEYPAD</span>
+      </div>
+      <section id="panel" hidden aria-live="polite"></section>
+      <section id="ending" hidden>
+        <h2>Out, before the glass fogs over.</h2>
+        <p id="ending-text"></p>
+        <button id="again-btn" type="button">Play again</button>
+      </section>
+    </div>
+  </main>
+
+  <p id="message" role="status" aria-live="polite"></p>
+
+  <footer id="inventory-bar">
+    <span id="inventory-label">INVENTORY</span>
+    <div id="inventory" role="listbox" aria-label="Inventory"></div>
+    <p id="selected-note">Select a tool, then click where to use it.</p>
+  </footer>
+</div>
+
+<script src="js/state.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/hints.js"></script>
+<script src="js/room-art.js"></script>
+<script src="js/puzzles.js"></script>
+<script src="js/panels.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
